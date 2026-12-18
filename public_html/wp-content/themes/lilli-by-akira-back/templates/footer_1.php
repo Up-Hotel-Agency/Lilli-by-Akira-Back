@@ -1,29 +1,4 @@
-<?php wp_enqueue_style( 'block-acf-instagram', get_template_directory_uri() . '/assets/css/instagram/instagram.css' ); ?>
-<section class="row instagram-block-class container has-background background--media palette--inherit theme--accent" data-aos-id="instagram">
-    <div class="instagram-block text-align-center">
-        <div class="insta-title">
-            <?php if (get_field('insta_title', 'options')): ?>
-                <p class="subtitle"><?php the_field('insta_title', 'options') ?></p>
-            <?php endif; ?>
-        </div>
-        <div class="insta-images" id="instafeed" data-account="<?php echo get_field('instagram', 'options'); ?>">
-            <?php $instagram = up_instagram('lilli_byakiraback'); ?>
-            <?php if(is_array($instagram)): ?>
-            <?php $count = 1; foreach($instagram as $post):?>
-                <?php if($count > 4): break; endif; ?>
-                <a href="<?php echo $post['permalink'];?>" target="_blank" class="instagram-image">
-                    <img loading="lazy" src="<?php echo $post['src'];?>" alt="Instagram post image">
-                </a>
-            <?php $count++; endforeach; ?>
-            <?php endif; ?>
-        </div>
-        <div class="insta-content">
-            <?php if (get_field('insta_content', 'options')): ?>
-                <p><?php the_field('insta_content', 'options'); ?></p>
-            <?php endif; ?>
-        </div>
-    </div>
-</section>
+
 
 <footer class="footer" style="background-image: url('<?php echo get_field('footer_background_image', 'options'); ?>');">
     <div class="container footer-main">
