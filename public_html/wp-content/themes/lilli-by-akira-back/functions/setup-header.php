@@ -9,7 +9,7 @@ if(!function_exists('get_header_type')){
 
 register_nav_menu( 'Main Menu', 'Main Menu' );
 
-if( get_header_type() == 'header_1' ) {
+if( get_header_type() == 'header_3' ) {
     // register menus for header type 1
     register_nav_menu( 'Sticky Header Left', 'Sticky Header Left' );
 }

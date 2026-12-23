@@ -9,8 +9,7 @@
 		</a>
 	</div>
 	<div class="header-right flex items-center">
-		<?php wp_nav_menu( array( 'theme_location' => 'Main Menu' , 'container' => false, 'menu_class' => 'list-reset hide-mobile' ) ); ?>
-		
+		<?php wp_nav_menu( array( 'theme_location' => 'Sticky Header Left' , 'container' => false, 'menu_class' => 'list-reset hide-mobile' ) ); ?>		
 		<?php block_buttons(get_field('header_button_field_link', 'options'), [
 			'class' => 'button no-margin',
 			'type'  => 'primary'

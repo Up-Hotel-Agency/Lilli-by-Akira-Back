@@ -67,6 +67,20 @@ $vars-text-styles: (
         )
     ),
 
+    "medium-heading": (
+        "global": (
+            "font-family": var(--font-family-primary),
+            "font-weight": 600,
+            "font-style": regular,
+            "text-transform": uppercase
+        ),
+        "1": (
+            "font-size": clamp(1.25rem, 1.162rem + 0.376vw, 1.5rem),
+            "line-height": var(--line-height-x-tight),
+            "letter-spacing": var(--letter-spacing-0)
+        )
+    ),
+
     "small-heading": (
         "global": (
             "font-family": var(--font-family-primary),
