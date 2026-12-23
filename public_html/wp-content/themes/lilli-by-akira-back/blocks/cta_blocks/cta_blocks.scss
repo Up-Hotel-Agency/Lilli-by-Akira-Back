@@ -96,6 +96,22 @@
                 right: var(--space-m);
             }
         }
+
+        @include breakpoint(max-width, M) {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: var(--space-m) var(--space-s);
+
+            .js-cta-blocks {
+                flex: 0 0 100%;
+            }
+
+            button.slick-control {
+                position: static;
+                transform: none;
+            }
+        }
     }
 }
 
