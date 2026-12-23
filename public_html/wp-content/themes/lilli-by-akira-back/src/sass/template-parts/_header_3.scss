@@ -140,7 +140,7 @@ body {
 
 .header-right {
     padding-right: var(--container-wide);
-    gap: var(--space-m);
+    gap: 0;
     height: 100%;
     padding: unset;
 
@@ -149,6 +149,11 @@ body {
         padding-right: 0;
         gap: 0;
     }
+
+    #menu-sticky-header-left {
+        margin-right: var(--space-m);
+    }
+
     > ul > li {
         > a {
             height: var(--header-height);
@@ -220,6 +225,7 @@ body {
 }
 
 .nav-toggle {
+    display: flex;
     width: var(--header-height);
     aspect-ratio: 1;
     background-color: var(--color-body);

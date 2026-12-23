@@ -15,7 +15,7 @@
 			'class' => 'button no-margin',
 			'type'  => 'primary'
 		]); ?>
-		<a href="#" title="Toggle menu" class="hidden nav-toggle js-nav-toggle sm:flex items-center justify-center"><div class="menu-icon"><span></span><span></span><span></span></div></a>
+		<a href="#" title="Toggle menu" class="nav-toggle js-nav-toggle sm:flex items-center justify-center"><div class="menu-icon"><span></span><span></span><span></span></div></a>
 	
 		<?php if(get_field('display_search_bar', 'options')):?>
 			<?php include 'search-bar.php'; ?>
